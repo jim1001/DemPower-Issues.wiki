@@ -2,7 +2,7 @@ By design, these go through the content pages sequentially.
 
 The Back button does the opposite of the Forward button. It is NOT a History button.
 
-If you think of the DemPower guide as a book then you can move through the pages by repeatedly tapping the Forward button:
+If you think of the DemPower guide as a book then the Forward button moves you to the next numbered page and the Back button to the previous numbered page:
 
 * Page 1: Splash screen (tap Enter)
 * Page 2: Home screen
@@ -17,10 +17,10 @@ If you think of the DemPower guide as a book then you can move through the pages
 * Page 11: 1.1 Couples’ experiences (1)
 * Page 12: 1.1 Activities
 * Page 13: 1.2 Inside your home
-* etc
+* etc etc...
 
 Example 1:
-* Start on Home screen
+* Start on Home screen (Page 2)
 * Tap: 1 Home & neighbourhood => Page 8
 * Tap: Back => Page 7 (not Home screen)
 
